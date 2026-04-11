@@ -39,6 +39,24 @@ CLI will bootstrap a new local app from that repository
 |-----|-------------|--------|
 | PRM | Open-source partner relationship management for software vendors running agency ecosystems. Tracks contribution, pipeline, and won-business KPIs to drive tiers and lead distribution. | [open-mercato/ready-app-oss-prm](https://github.com/open-mercato/ready-app-oss-prm) |
 
+## Specs
+
+If you want to propose a new ready app before the repository exists, add a spec in `specs/`.
+
+Use this naming format for every spec:
+
+```text
+YYYY-MM-DD-<ready-app-name>
+```
+
+## Apps In Queue
+
+Apps that already have a spec and are ready to be implemented
+
+| App | Spec | Status |
+|-----|------|--------|
+| _No apps in queue yet_ | - | - |
+
 ## Add Yours
 
 If you built an Open Mercato app and want it on this list, open a pull request with:
