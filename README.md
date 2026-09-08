@@ -38,6 +38,7 @@ CLI will bootstrap a new local app from that repository
 | App | Description | Repository |
 |-----|-------------|--------|
 | PRM | Open-source partner relationship management for software vendors running agency ecosystems. Tracks contribution, pipeline, and won-business KPIs to drive tiers and lead distribution. | [open-mercato/ready-app-oss-prm](https://github.com/open-mercato/ready-app-oss-prm) |
+| Make to Order | Make-to-order manufacturing for highly configurable products, with versioned business rules that can be edited, tested, and published at runtime without redeployment. | [nght-tech/make-to-order](https://github.com/nght-tech/make-to-order) |
 
 ## Specs
 
